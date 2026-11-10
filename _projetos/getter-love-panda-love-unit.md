@@ -11,9 +11,9 @@ progress_stages:
   - name: Preparação e análise dos arquivos
     percentage: 50
   - name: Tradução de textos
-    percentage: 2
+    percentage: 90
   - name: Tradução de sprites
-    percentage: 0
+    percentage: 80
   - name: Testes no jogo
     percentage: 5
   - name: Revisão e correções
