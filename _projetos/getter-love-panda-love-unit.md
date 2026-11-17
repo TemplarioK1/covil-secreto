@@ -17,7 +17,7 @@ progress_stages:
   - name: Testes no jogo
     percentage: 5
   - name: Revisão e correções
-    percentage: 0
+    percentage: 50
 progress_platform_groups: []
 game_developer: Hudson Soft
 game_publisher: Hudson Soft
